@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 594 538">
+  <!-- Le L plié de CripteLabs (LELOGO/2ICONE.png, version blanche), redessiné en vecteur. -->
+  <defs>
+    <linearGradient id="barre" x1="70" y1="530" x2="330" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#909193"/>
+      <stop offset=".7" stop-color="#ededee"/>
+      <stop offset="1" stop-color="#f8f8f8"/>
+    </linearGradient>
+    <linearGradient id="pli" x1="280" y1="300" x2="500" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8a8b8d"/>
+      <stop offset="1" stop-color="#ececed"/>
+    </linearGradient>
+    <linearGradient id="montant" x1="300" y1="0" x2="40" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e6e6e7"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#barre)" d="M22 505 142 377 507 380 576 461Q588 476 578 491L557 520Q550 530 537 530H52Z"/>
+  <path fill="url(#pli)" d="M281 233 507 380 357 377Z"/>
+  <path fill="url(#montant)" d="M0 303 241 12Q251 0 266 0H297Q317 0 317 20V195L142 377 22 505 0 482Z"/>
+</svg>
